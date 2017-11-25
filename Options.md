@@ -1,7 +1,7 @@
 ## Pre-rewrite
 Every installation of Rizumu has a `Options.json` file. This file holds a bunch of information about your personalized experience with Rizumu.
 
-** Options object**
+**Options object**
 
 | Field      | Description                                  |
 |------------|----------------------------------------------|
